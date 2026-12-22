@@ -93,7 +93,7 @@ animation: steam 5s infinite;}
 
 .soc:hover {box-shadow: #d8d083 0 0 10px 2px;}
 
-@media (max-width: 450px){
+@media (max-width: 550px){
     .nazvanie {font-size: 3.5vw;}
     .silki {width: 100%; height: 5%;
     flex-direction: row; position: static;
